@@ -1,0 +1,10 @@
+using System;
+using EventPlanner.Domain.Entities;
+
+namespace EventPlanner.Application.Interfaces;
+
+public interface IRegistrationRepository
+{
+    Task<bool> IsUserRegisteredAsync(Guid eventId, Guid userId);
+    Task<Guid> AddAsync(Registration registration);
+}

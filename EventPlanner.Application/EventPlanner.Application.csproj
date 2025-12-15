@@ -1,5 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
+    <Compile Include="Interfaces/IRegistrationRepository" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\EventPlanner.Domain\EventPlanner.Domain.csproj" />
   </ItemGroup>
   <ItemGroup>
@@ -8,6 +11,7 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Features/Event/GetAllEvents/" />
+    <Folder Include="Features/Registration/" />
   </ItemGroup>
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
